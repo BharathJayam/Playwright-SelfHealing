@@ -1,4 +1,4 @@
-# VibeTestQ — Self-Healing Test Automation Framework
+ Self-Healing Test Automation Framework
 
 **Playwright · TypeScript · Enterprise POM · Self-Healing · GitHub Pages Reporting**
 
